@@ -76,7 +76,7 @@ export default function WalletPage() {
         <Navbar />
         <div className="p-4 flex flex-col gap-6">
           <div>
-            <h1 className="text-2xl font-bold px-4 text-amber-500">Projects</h1>
+            <h1 className="text-2xl font-bold px-4 text-amber-500">PROJECTS</h1>
           </div>
           <div>
             <div className="lg:hidden text-center">

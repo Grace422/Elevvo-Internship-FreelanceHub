@@ -8,7 +8,7 @@ export default function SettingsPage() {
                 <Navbar />
                 <div className="p-4 flex flex-col gap-6">
                   <div>
-                    <h1 className="text-2xl font-bold text-amber-500">Settings</h1>
+                    <h1 className="text-2xl font-bold text-amber-500">SETTINGS</h1>
                   </div>
                  
                 </div>

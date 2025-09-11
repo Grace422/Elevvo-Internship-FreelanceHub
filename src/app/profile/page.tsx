@@ -10,7 +10,7 @@ export default function ProfilePage() {
                 <div className="p-8 flex flex-col lg:flex-row gap-6 items-center justify-center">
                   <div className="flex flex-col gap-4 items-center border rounded-lg p-4">
                     <Image src="/woman.jpeg" alt="avatar" width={400} height={200} className="rounded-full w-80 h-80 object-cover"/>
-                    <div className="flex flex-col gap-2 items-center">
+                    <div className="flex flex-col gap-2 items-center border-t-4 w-full">
                         <h2 className="text-2xl font-bold">Jane Doe</h2>
                         <p className="text-lg ">123456789</p>
                         <p className="text-lg text-gray-600">janedoe@gmail.com</p>
@@ -33,7 +33,7 @@ export default function ProfilePage() {
                         </label>
                     </div>
                     <div className="flex items-end justify-end">
-                        <button className="rounded-lg py-2 px-6 text-white bg-amber-800">Save</button>
+                        <button className="rounded-lg py-2 px-6 text-white bg-amber-800 font-bold">Save</button>
                     </div>
                  </div>
                 </div>

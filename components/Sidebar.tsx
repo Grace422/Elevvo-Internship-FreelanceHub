@@ -27,10 +27,10 @@ export default function Sidebar() {
         }
     ]
   return (
-    <div className=" hidden lg:flex flex-col gap-8 py-8 min-h-screen w-70 bg-amber-200 justify-between">
+    <div className=" hidden lg:flex flex-col gap-8 py-8 min-h-screen w-70 bg-gray-300 justify-between">
       <div className="gap-10 flex flex-col">
         <div className="px-8">
-          <h1 className="text-2xl font-bold">FreelanceHub</h1>
+          <h1 className="text-3xl font-bold text-slate-900">FreelanceHub</h1>
         </div>
         <div className="flex flex-col gap-5">
           <div className="flex flex-col gap-2 px-4">
@@ -42,8 +42,8 @@ export default function Sidebar() {
                     key={index}
                     className={`whitespace-nowrap py-4 px-2 font-medium text-sm transition-colors flex gap-2 items-center ${
                 isActive
-                  ? 'bg-amber-800 rounded-lg text-white'
-                  : 'border-transparent text-black-500 hover:text-amber-500'
+                  ? 'bg-slate-800 rounded-lg text-white'
+                  : 'border-transparent text-black hover:text-slate-500'
               }`}
                 >
                     <link.icon />
@@ -55,7 +55,7 @@ export default function Sidebar() {
         </div>
       </div>
       <div className="items-center flex px-4">
-        <button className="rounded-xl bg-amber-500 text-white text-xl font-bold py-2 px-12 w-full">
+        <button className="rounded-xl bg-amber-800 text-white text-xl font-bold py-2 px-12 w-full">
           Logout
         </button>
       </div>

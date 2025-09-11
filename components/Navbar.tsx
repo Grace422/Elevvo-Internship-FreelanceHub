@@ -50,7 +50,7 @@ export default function Navbar() {
     },
   ];
   return (
-    <div className="flex justify-between items-center px-4 bg-amber-200 w-full h-16 relative">
+    <div className="flex justify-between items-center px-4 bg-gray-200 w-full h-16 relative">
       <div className="w-1/3 flex gap-2 items-center justify-center">
         {!open ? (
           <Menu className="lg:hidden" size={44} onClick={openMenu} />
